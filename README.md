@@ -5,4 +5,6 @@ four posts from @Intisarirootbir answering four different @makefunai pool
 posts, listed in `POSTS.json`. `main.ts` (Node 22, standard library only)
 validates the list and copies it to the output directory.
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/boost-x-daily-20261218-2000)
+[![make.fun · boost-x-daily-20261218-2000](https://make.fun/badge/boost-x-daily-20261218-2000.svg)](https://make.fun/bounty/boost-x-daily-20261218-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261218-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261218-2000/colosure1/boost-x-20261219/rank.svg)](https://make.fun/bounty/boost-x-daily-20261218-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261218-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261218-2000/colosure1/boost-x-20261219/reward.svg)](https://make.fun/bounty/boost-x-daily-20261218-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261218-2000)

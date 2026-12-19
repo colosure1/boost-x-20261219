@@ -1,5 +1,6 @@
-// Boost X entry for boost-x-daily-20261218-2000.
-// Hands in the list of X posts that answer make.fun's pool posts.
+// Boost X entry for boost-x-daily-20261218-2000 (19 Dec edition).
+// Hands in the list of X posts that answer make.fun's pool posts,
+// after validating count, shape, uniqueness and single account.
 import { copyFileSync, mkdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
